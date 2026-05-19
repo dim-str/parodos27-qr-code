@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Μενού - Το Μαγειρείο</title>
+    <style>
+        /* Ορισμός βασικών χρωμάτων για εύκολη αλλαγή */
+        :root {
+            --olive: #f7f3ec;        /* Βασικό λαδί */
+            --olive-dark: #4a4e3e;   /* Σκούρο λαδί για τίτλους */
+            --bg-color: #fafafa;     /* Πολύ απαλό "σπασμένο" λευκό */
+            --text-main: #333333;    /* Σκούρο γκρι για τα πιάτα */
+            --text-light: #777777;   /* Ανοιχτό γκρι για τις περιγραφές */
+            --line-color: #eaeaea;   /* Πολύ αχνό γκρι για τις γραμμές */
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px; 
+        }
+
+        /* Μίνιμαλ Επικεφαλίδα */
+        header {
+            background-color: var(--bg-color);
+            text-align: center;
+            padding: 40px 15px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: 400;
+            color: var(--olive-dark);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Μίνιμαλ Σταθερή Μπάρα */
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: rgba(250, 250, 250, 0.95); /* Ελαφρώς διάφανο */
+            backdrop-filter: blur(5px); /* Θόλωμα στο φόντο όταν σκρολάρεις */
+            border-bottom: 1px solid var(--line-color);
+            display: flex;
+            overflow-x: auto;
+            white-space: nowrap;
+            padding: 12px 15px;
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--olive-dark);
+            font-size: 14px;
+            padding: 6px 14px;
+            margin-right: 8px;
+            border: 1px solid var(--olive);
+            border-radius: 30px;
+            transition: all 0.2s;
+        }
+
+        main {
+            padding: 15px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 50px;
+            padding-top: 10px;
+        }
+
+        /* Μίνιμαλ Τίτλοι Κατηγοριών */
+        h2 {
+            font-size: 16px;
+            color: var(--olive-dark);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--olive);
+            padding-bottom: 8px;
+            display: inline-block;
+        }
+
+        /* Μίνιμαλ Λίστα Πιάτων (Χωρίς κουτάκια) */
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 15px 0;
+            border-bottom: 1px solid var(--line-color);
+        }
+
+        /* Το τελευταίο πιάτο κάθε κατηγορίας να μην έχει γραμμή από κάτω */
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .menu-item .details {
+            padding-right: 15px;
+        }
+
+        .menu-item .details h3 {
+            margin: 0 0 4px 0;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .menu-item .details p {
+            margin: 0;
+            font-size: 13px;
+            color: var(--text-light);
+            line-height: 1.4;
+        }
+
+        .menu-item .price {
+            font-weight: 500;
+            font-size: 15px;
+            color: var(--olive-dark);
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Πάροδος 27</h1>
+    </header>
+
+    <nav>
+        <a href="#piata-imeras">Πιάτα Ημέρας</a>
+        <a href="#orektika">Ορεκτικά</a>
+        <a href="#kouver">Κουβέρ</a>
+        <a href="#salates">Σαλάτες</a>
+        <a href="#omeletes">Ομελέτες</a>
+        <a href="#tis-oras">Της ώρας</a>
+        <a href="#zymarika">Ζυμαρικά</a>
+        <a href="#anapsyktika">Αναψυκτικά</a>
+        <a href="#mpyres">Μπύρες</a>
+    </nav>
+
+    <main>
+        
+        <section id="piata-imeras">
+            <h2>Πιατα Ημερας</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Μουσακάς παραδοσιακός</h3>
+                    <p>Με φρέσκο μοσχαρίσιο κιμά, μελιτζάνες και αφράτη μπεσαμέλ</p>
+                </div>
+                <div class="price">8.50€</div>
+            </div>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Γεμιστά</h3>
+                    <p>Με ρύζι, μυρωδικά και έξτρα παρθένο ελαιόλαδο</p>
+                </div>
+                <div class="price">7.00€</div>
+            </div>
+        </section>
+
+        <section id="orektika">
+            <h2>Ορεκτικα</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Τζατζίκι</h3>
+                    <p>Χειροποίητο με στραγγιστό γιαούρτι</p>
+                </div>
+                <div class="price">3.50€</div>
+            </div>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Φέτα ψητή</h3>
+                    <p>Με ντομάτα, πιπεριά και ελαιόλαδο</p>
+                </div>
+                <div class="price">4.50€</div>
+            </div>
+        </section>
+
+        <section id="kouver">
+            <h2>Κουβερ</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Ψωμί</h3>
+                    <p>Φρέσκο ζυμωτό ψωμί ανά άτομο</p>
+                </div>
+                <div class="price">1.00€</div>
+            </div>
+        </section>
+
+        <section id="salates">
+            <h2>Σαλατες</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Χωριάτικη</h3>
+                    <p>Ντομάτα, αγγούρι, κρεμμύδι, πιπεριά, ελιές Καλαμών, φέτα ΠΟΠ</p>
+                </div>
+                <div class="price">6.50€</div>
+            </div>
+        </section>
+
+        <section id="omeletes">
+            <h2>Ομελετες</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Χωριάτικη Ομελέτα</h3>
+                    <p>Με 3 αυγά, πατάτες, λουκάνικο και φέτα</p>
+                </div>
+                <div class="price">6.00€</div>
+            </div>
+        </section>
+
+        <section id="tis-oras">
+            <h2>Της ωρας</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Μπιφτέκια σχάρας</h3>
+                    <p>Από 100% μοσχαρίσιο κιμά, με πατάτες τηγανιτές</p>
+                </div>
+                <div class="price">8.50€</div>
+            </div>
+        </section>
+
+        <section id="zymarika">
+            <h2>Ζυμαρικα</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Μακαρόνια με κιμά</h3>
+                    <p>Σπαγγέτι με πλούσια σάλτσα μοσχαρίσιου κιμά</p>
+                </div>
+                <div class="price">7.50€</div>
+            </div>
+        </section>
+
+        <section id="anapsyktika">
+            <h2>Αναψυκτικα</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Coca-Cola 330ml</h3>
+                    <p>Κανονική, Zero, Light</p>
+                </div>
+                <div class="price">2.00€</div>
+            </div>
+        </section>
+
+        <section id="mpyres">
+            <h2>Μπυρες</h2>
+            <div class="menu-item">
+                <div class="details">
+                    <h3>Άλφα 500ml</h3>
+                    <p>Φιάλη</p>
+                </div>
+                <div class="price">3.50€</div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
